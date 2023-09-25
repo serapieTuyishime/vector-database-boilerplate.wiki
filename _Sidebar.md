@@ -4,7 +4,7 @@
 
 # Folder structure
 
-* [_partials]()
+* [_partials](https://github.com/serapieTuyishime/vector-database-boilerplate/wiki/_partials)
 * [basic components]()
 * [sections]()
 

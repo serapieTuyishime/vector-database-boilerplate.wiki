@@ -8,7 +8,7 @@
 * [basic components]()
 * [sections]()
 
-# [State management](https://github.com/serapieTuyishime/vector-database-boilerplate/wiki/Services)
+# [State management](https://github.com/serapieTuyishime/vector-database-boilerplate/wiki/state-management)
 
 # [Hooks]()
 

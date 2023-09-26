@@ -1,0 +1,1 @@
+Services are an extra layer that manages the business logic of the app

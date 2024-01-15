@@ -1,10 +1,10 @@
-# Introductions
+# <u>Introductions</u>
 
 [Home](https://github.com/serapieTuyishime/vector-database-boilerplate/wiki/Introduction-to-dacade)
 
-# Folder structure
-
 # [Contribution guidelines](https://github.com/dacadeorg/dacade-frontend-app/blob/dev/CONTRIBUTING.md)
+
+# <u>Folder structure</u>
 
 * [_partials](https://github.com/serapieTuyishime/vector-database-boilerplate/wiki/_partials)
 * [basic components]()
